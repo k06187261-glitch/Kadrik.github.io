@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Срочно! Спасем качка Колю</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            color: #333;
+            background-color: #f5f5f5;
+        }
+        
+        header {
+            background-color: #d32f2f;
+            color: white;
+            text-align: center;
+            padding: 2rem 0;
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        .main-image {
+            width: 100%;
+            max-height: 500px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin: 20px 0;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        
+        .content {
+            background-color: white;
+            padding: 30px;
+            border-radius: 8px;
+            margin: 30px 0;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        
+        .donate-btn {
+            display: inline-block;
+            background-color: #d32f2f;
+            color: white;
+            padding: 15px 30px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            font-size: 18px;
+            margin: 20px 0;
+            transition: background-color 0.3s;
+        }
+        
+        .donate-btn:hover {
+            background-color: #b71c1c;
+        }
+        
+        .urgent-alert {
+            background-color: #ffeb3b;
+            padding: 15px;
+            border-left: 5px solid #d32f2f;
+            margin: 20px 0;
+            font-weight: bold;
+        }
+        
+        .payment-methods {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin: 30px 0;
+        }
+        
+        .payment-method {
+            flex: 1;
+            min-width: 200px;
+            padding: 20px;
+            background-color: #f9f9f9;
+            border-radius: 8px;
+            text-align: center;
+        }
+        
+        .celebrities-section {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin: 30px 0;
+        }
+        
+        .celebrity-card {
+            flex: 1;
+            min-width: 300px;
+            padding: 20px;
+            background-color: #f9f9f9;
+            border-radius: 8px;
+            text-align: center;
+        }
+        
+        .celebrity-image {
+            width: 100%;
+            max-height: 300px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #333;
+            color: white;
+        }
+        
+        @media (max-width: 768px) {
+            .payment-methods, .celebrities-section {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>СРОЧНО! Коля умирает без тестостерона</h1>
+            <p>Качок, жмущий 150 кг лежа, нуждается в вашей помощи!</p>
+        </div>
+    </header>
+    
+    <div class="container">
+        <img src="https://example.com/rust-site-preview.jpg" alt="Коля-качок" class="main-image">
+        
+        <div class="urgent-alert">
+            ⚠️ ВНИМАНИЕ! Коля в критическом состоянии из-за отказа печени от стероидов. Ему срочно нужен тестостерон и медицинская помощь!
+        </div>
+        
+        <div class="content">
+            <h2>Трагедия настоящего качка</h2>
+            <p>Коля - легенда местного кача. 150 кг в жиме лежа - это не шутки. Но его мечта о идеальном теле обернулась кошмаром.</p>
+            <p>После года тяжелых циклов стероидов его организм дал сбой:</p>
+            <ul>
+                <li>Печень отказывает</li>
+                <li>Естественная выработка тестостерона прекратилась</li>
+                <li>Почки работают на пределе</li>
+                <li>Но он все еще жмет 150, потому что Коля - боец!</li>
+            </ul>
+            
+            <h2>Срочная потребность в тестостероне</h2>
+            <p>Без регулярных инъекций тестостерона:</p>
+            <ul>
+                <li>Мышечная масса начнет стремительно разрушаться</li>
+                <li>Появится депрессия и суицидальные мысли</li>
+                <li>Костная система станет хрупкой</li>
+                <li>Мы потеряем легенду качалки!</li>
+            </ul>
+            
+            <a href="#donate" class="donate-btn">СПАСТИ КОЛЮ!</a>
+        </div>
+        
+        <!-- Новый раздел с фотографиями знаменитостей -->
+        <div class="content">
+            <h2>Даже великие проходят через трудности</h2>
+            <p>Многие культуристы сталкивались с проблемами здоровья из-за стероидов. Вот как выглядели легенды в трудные моменты:</p>
+            
+            <div class="celebrities-section">
+                <div class="celebrity-card">
+                    <h3>Ронни Колеман</h3>
+                    <p>8-кратный Мистер Олимпия, сейчас прикован к инвалидному креслу после многочисленных операций на позвоночнике</p>
+                    <img src="https://www.ambal.ru/man.php?m=15&im=150714" alt="Грустный Ронни Колеман" class="celebrity-image">
+                    <p>После завершения карьеры Ронни перенес более 10 операций и с трудом передвигается :cite[1]:cite[4]</p>
+                </div>
+                
+                <div class="celebrity-card">
+                    <h3>Арнольд Шварценеггер</h3>
+                    <p>Легенда бодибилдинга и кино, переживший операцию на сердце</p>
+                    <img src="https://cdnn11.img.sputnik.by/img/07e5/07/1e/1055252108_0:9:3073:1737_1920x0_80_0_0_1678c2d1aff6948a6ecc74a70a60c5d8.jpg.webp" alt="Грустный Арнольд Шварценеггер" class="celebrity-image">
+                    <p>Арнольд в возрасте 74 лет, переживающий трудные времена после операции :cite[2]:cite[8]</p>
+                </div>
+            </div>
+            
+            <p>Эти примеры показывают, как важно вовремя получить помощь. Не дайте Коле повторить их судьбу!</p>
+        </div>
+        
+        <div class="content" id="donate">
+            <h2>Куда пойдут ваши деньги?</h2>
+            <div class="payment-methods">
+                <div class="payment-method">
+                    <h3>💉 Тестостерон энантат</h3>
+                    <p>10 ампул по 250 мг</p>
+                    <p>15,000 руб</p>
+                </div>
+                
+                <div class="payment-method">
+                    <h3>🧪 Поддержка печени</h3>
+                    <p>Гептрал и Эссенциале</p>
+                    <p>8,000 руб</p>
+                </div>
+                
+                <div class="payment-method">
+                    <h3>🏥 Анализы</h3>
+                    <p>Печеночные пробы, тестостерон, ЛГ, ФСГ</p>
+                    <p>5,000 руб</p>
+                </div>
+                
+                <div class="payment-method">
+                    <h3>🍗 Спортпит</h3>
+                    <p>Протеин, BCAA, креатин</p>
+                    <p>7,000 руб</p>
+                </div>
+            </div>
+            
+            <h2>Способы перевода денег</h2>
+            <div class="payment-methods">
+                <div class="payment-method">
+                    <h3>Банковская карта</h3>
+                    <p>Сбербанк</p>
+                    <p><strong>2202 1234 5678 9012</strong></p>
+                    <p>Коля Качков</p>
+                </div>
+                
+                <div class="payment-method">
+                    <h3>Bitcoin</h3>
+                    <p>BTC Кошелек</p>
+                    <p><small>1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa</small></p>
+                </div>
+                
+                <div class="payment-method">
+                    <h3>USDT (TRC20)</h3>
+                    <p>Для анонимных переводов</p>
+                    <p><small>TJXZ6XpBQ5o5X5X5X5X5X5X5X5X5X5X5X5X</small></p>
+                </div>
+            </div>
+            
+            <div class="urgent-alert">
+                💪 После перевода напишите "Для Коли" и сумму в Telegram @kolya_sos - мы вышлем вам видео, как Коля жмет ваш вес на 1 раз!
+            </div>
+        </div>
+        
+        <div class="content">
+            <h2>Почему мы просим о помощи?</h2>
+            <p>Коля всегда помогал другим в зале, теперь его очередь получить поддержку. Он не просит милостыню - он предлагает:</p>
+            <ul>
+                <li>За 1000 руб - персональный совет по питанию</li>
+                <li>За 5000 руб - программа тренировок</li>
+                <li>За 10000 руб - видео с благодарностью и демонстрацией вашего веса в жиме</li>
+                <li>За 50000 руб - Коля придет в ваш зал и покажет мастер-класс (когда восстановится)</li>
+            </ul>
+        </div>
+    </div>
+    
+    <footer>
+        <div class="container">
+            <p>© 2023 Спасение качка Коли | Не является медицинской рекомендацией</p>
+            <p>Контакты: Telegram @kolya_sos | kolya.pumping@example.com</p>
+        </div>
+    </footer>
+</body>
+</html>
